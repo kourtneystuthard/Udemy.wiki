@@ -1,3 +1,4 @@
+# How to create a page layout
 1. Go to **System Settings > Objects and Fields**. Select the object you want to create a layout for.
 2. From the Object Management list, select **Page Layouts**.
 3. On accounts using Advanced Permissions, click **New Layout** or choose an existing layout. If your account is set to Simple Permissions, you will only be able to select and change the default layout from the list (you can skip to step 7).
