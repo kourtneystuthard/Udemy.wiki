@@ -1,3 +1,4 @@
+# How to edit company settings
 1. Go to **System Settings > Company Settings**.
 2. Click the edit icon.
 3. Edit your Organization Details, Locale Settings, and Fiscal Year. 
