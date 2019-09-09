@@ -6,3 +6,4 @@
 Select a name from the list and click Add to activate the user in Insightly. The user will receive an email and will be able to sign in using their G Suite login. For these users, you can skip the next step.
 Users from outside your domain, including subdomains, won't appear in the list and can be added in the next step. These users won't be able to log in from Gmail.
 4. If you are not using Insightly for G Suite or are adding a user from outside of your G Suite domain, enter the new user's first name, last name, and e-mail address.
+5. Select a Profile for the user.
